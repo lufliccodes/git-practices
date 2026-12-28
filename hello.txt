@@ -1,0 +1,4 @@
+Hello, GitHub!
+
+I'm Lovely, and I'm learning Git
+one step at a time.
